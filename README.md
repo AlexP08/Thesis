@@ -6,7 +6,7 @@ This repository contains the full original Russian-language PDF version of my ba
 
 **Title:** Design of IT Infrastructure for the Implementation of DevOps Practices in the Retail Sector  
 **Author:** Alexander Pavlov  
-**Year:** 2024  
+**Year:** 2025  
 **Language:** Russian  
 **Degree programme:** Applied Computer Science  
 
