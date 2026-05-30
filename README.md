@@ -12,4 +12,4 @@ This repository contains the full original Russian-language PDF version of my ba
 
 ## Full Thesis Text
 
-[Download the full thesis PDF](Pavlov_Alexander_Bachelor_Thesis_Russian.pdf)
+[Download the full thesis PDF](PavlovA_Bachelor_Thesis_text.pdf)
